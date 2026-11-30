@@ -19,6 +19,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.Flight
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -139,9 +140,9 @@ fun Wordmark(onClick: () -> Unit) {
             modifier = Modifier.size(32.dp).clip(RoundedCornerShape(6.dp)).background(Gfe.Mark),
             contentAlignment = Alignment.Center,
         ) {
-            DisplayText("G", 18.sp, color = Gfe.OnMark)
+            Icon(Icons.Filled.Flight, contentDescription = null, tint = Gfe.OnMark, modifier = Modifier.size(20.dp))
         }
-        DisplayText("GFE Desk", 20.sp)
+        DisplayText("GenFam2", 20.sp)
     }
 }
 
