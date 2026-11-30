@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.GfeDesk" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#E4E0D6</item>
+        <item name="android:navigationBarColor">#E4E0D6</item>
+        <item name="android:windowBackground">#E4E0D6</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
